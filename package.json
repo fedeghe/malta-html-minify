@@ -21,7 +21,7 @@
         "url": "https://github.com/fedeghe/malta-html-minify/issues"
     },
     "dependencies": {
-        "html-minifier": "4.0.0"
+        "html-minifier": "5.0.1"
     },
     "main": "./index.js"
 }
